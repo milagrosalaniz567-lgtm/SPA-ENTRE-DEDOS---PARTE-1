@@ -1,4 +1,4 @@
-/*
+
 PROYECTO: SPA ENTRE DEDOS - PARTE 1
 GRUPO: 8
 INTEGRANTES:
@@ -6,7 +6,7 @@ INTEGRANTES:
 - Milagros Alaniz
 - Alejo Mango
 - Pablo Mango
-*/
+
 package vista;
 
 import modelo.Cliente;
