@@ -1,13 +1,13 @@
 
-PROYECTO: SPA ENTRE DEDOS - PARTE 1
-GRUPO: 8
-INTEGRANTES:
-- Cristian Rivero
-- Milagros Alaniz
-- Alejo Mango
-- Pablo Mango
+//PROYECTO: SPA ENTRE DEDOS - PARTE 1
+//GRUPO: 8
+//INTEGRANTES:
+//- Cristian Rivero
+//- Milagros Alaniz
+//- Alejo Mango
+//- Pablo Mango
 
-package vista;
+package vistas;
 
 import modelo.Cliente;
 import persistencia.ClienteData;
